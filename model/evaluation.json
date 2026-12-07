@@ -1,0 +1,10 @@
+{
+  "uci_training_rows": 2380,
+  "greeting_examples": 7,
+  "test_rows": 591,
+  "features": 4704,
+  "binary_accuracy": 0.8342,
+  "covered_fraction": 0.9154,
+  "covered_accuracy": 0.8595,
+  "hello_logit": 1.8503
+}
